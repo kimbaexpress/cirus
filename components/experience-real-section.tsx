@@ -90,11 +90,12 @@ export function ExperienceRealSection() {
 
           <article className="work-card">
             <div className="work-visual work-visual-systems" aria-hidden="true">
-              <svg className="work-system-lines" viewBox="0 0 192 128" fill="none">
-                <path d="M96 64 L20 24" />
-                <path d="M96 64 L172 24" />
-                <path d="M96 64 L20 104" />
-                <path d="M96 64 L172 104" />
+              <div className="work-systems-stage">
+              <svg className="work-system-lines" viewBox="0 0 174 116" fill="none">
+                <path d="M87 58 L18 22" />
+                <path d="M87 58 L156 22" />
+                <path d="M87 58 L18 94" />
+                <path d="M87 58 L156 94" />
               </svg>
               <span className="work-data-flow flow-a" />
               <span className="work-data-flow flow-b" />
@@ -133,6 +134,7 @@ export function ExperienceRealSection() {
                   <path d="m21 16-9 5-9-5V8l9-5 9 5v8Z" />
                   <path d="M3.3 7.5 12 12l8.7-4.5M12 22V12" />
                 </svg>
+              </div>
               </div>
             </div>
             <h3>Sistemas</h3>

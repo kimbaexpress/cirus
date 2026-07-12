@@ -336,7 +336,10 @@ body {
 }
 
 .work-product {
-  width: 142px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(100%, 210px);
   padding: 10px;
   background: var(--work-panel-bg);
   border: 1px solid var(--work-panel-border);
@@ -349,20 +352,20 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 54px;
+  height: 48px;
   background: var(--work-image-bg);
   border-radius: 9px;
 }
 
 .work-product-line {
   width: 40%;
-  margin-top: 6px;
+  margin-top: 0;
 }
 
 .work-product-line.wide {
   width: 75%;
   height: 8px;
-  margin-top: 12px;
+  margin-top: 0;
   background: var(--work-line);
 }
 
@@ -370,7 +373,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 10px;
+  margin-top: 2px;
 }
 
 .work-qty {
@@ -449,17 +452,17 @@ body {
   transform: scale(1.1);
 }
 
-.work-visual-systems {
+.work-systems-stage {
+  position: relative;
   width: 174px;
   height: 116px;
-  margin: 8px auto 4px;
 }
 
 .work-system-lines {
   position: absolute;
   inset: 0;
-  width: 174px;
-  height: 116px;
+  width: 100%;
+  height: 100%;
   color: transparent;
 }
 
@@ -482,21 +485,21 @@ body {
 }
 
 .flow-a {
-  offset-path: path("M 96 64 L 20 24");
+  offset-path: path("M 87 58 L 18 22");
 }
 
 .flow-b {
-  offset-path: path("M 96 64 L 172 24");
+  offset-path: path("M 87 58 L 156 22");
   animation-delay: 0.6s;
 }
 
 .flow-c {
-  offset-path: path("M 96 64 L 20 104");
+  offset-path: path("M 87 58 L 18 94");
   animation-delay: 1.2s;
 }
 
 .flow-d {
-  offset-path: path("M 96 64 L 172 104");
+  offset-path: path("M 87 58 L 156 94");
   animation-delay: 1.8s;
 }
 
@@ -780,6 +783,7 @@ body {
   }
 
   .work-browser,
+  .work-product,
   .work-dashboard {
     width: min(240px, 100%);
   }
