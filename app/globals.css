@@ -450,16 +450,16 @@ body {
 }
 
 .work-visual-systems {
-  width: 174px;
+  position: relative;
+  width: 176px;
   height: 116px;
-  margin: 8px auto 4px;
 }
 
 .work-system-lines {
   position: absolute;
   inset: 0;
-  width: 174px;
-  height: 116px;
+  width: 100%;
+  height: 100%;
   color: transparent;
 }
 

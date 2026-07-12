@@ -74,14 +74,14 @@ export function ExperienceRealSection() {
                     </svg>
                   </div>
                 </div>
-              </div>
-              <div className="work-cart">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="8" cy="21" r="1" />
-                  <circle cx="19" cy="21" r="1" />
-                  <path d="M2.05 2.05h2l2.7 12.55a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.95-1.57L20 7H5.12" />
-                </svg>
-                <span>1</span>
+                <div className="work-cart">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="8" cy="21" r="1" />
+                    <circle cx="19" cy="21" r="1" />
+                    <path d="M2.05 2.05h2l2.7 12.55a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.95-1.57L20 7H5.12" />
+                  </svg>
+                  <span>1</span>
+                </div>
               </div>
             </div>
             <h3>Tienda online</h3>
